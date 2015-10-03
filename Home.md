@@ -7,8 +7,6 @@
 * adblock Package implements a parser and a matcher for AdBlockPlus rules.
 * import "github.com/pmezard/adblock/adblock"
 
-* Package implements a parser and a matcher for AdBlockPlus rules.
-
 The syntax of AdBlockPlus rules is partially defined in https://adblockplus.org/en/filter-cheatsheet and https://adblockplus.org/en/filters.
 
 To parse rules and build a matcher:
