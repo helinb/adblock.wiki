@@ -219,3 +219,9 @@ starts the proxy and makes it listen on HTTP on port 1080, HTTPS on port 1081, f
 * go get
 * go build
 * go install 
+
+* export GOPATH=/opt/adblock/adblock
+* cd /opt/adblock/adblock
+* go get -u github.com/pmezard/adblock/adblock
+
+
