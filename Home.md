@@ -215,6 +215,7 @@ starts the proxy and makes it listen on HTTP on port 1080, HTTPS on port 1081, f
 ## INSTALL
 * git clone  https://github.com/pmezard/adblock
 * export GOPATH=/opt/adblock/adstop
+* cd /opt/adblock/adstop
 * go get
 * go build
 * go install 
