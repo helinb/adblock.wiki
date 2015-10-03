@@ -4,7 +4,7 @@
 * prints any rules which cannot be parsed by adblock package.
 
 ## adblocak
-* adblock Package implements a parser and a matcher for AdBlockPlus rules.
+ adblock Package implements a parser and a matcher for AdBlockPlus rules.
 import "github.com/pmezard/adblock/adblock"
 
 Package implements a parser and a matcher for AdBlockPlus rules.
@@ -185,13 +185,13 @@ NewRuleOpts parses the rule part following the '$' separator and return content 
 type RulePart
 
 type RulePart struct {
-*    // Rule type, like Exact, Wildcard, etc.
-*    Type int
-*    // Rule part string representation
-*    Value string
-* }
+    // Rule type, like Exact, Wildcard, etc.
+    Type int
+    // Rule part string representation
+    Value string
+ }
 
-* RulePart is the base component of rules. It represents a single matching element, like an exact match, a wildcard, a domain anchor...
+ RulePart is the base component of rules. It represents a single matching element, like an exact match, a wildcard, a domain anchor...
 
 ## adstop
 * adstop is an ad-blocking transparent HTTP/HTTPS proxy.
