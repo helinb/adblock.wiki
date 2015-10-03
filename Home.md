@@ -1,7 +1,7 @@
 ## abpcheck 
-* abpcheck is a command line utility to verify AdBlockPlus rules.Running: 
-* $ abpcheck easylist.txt
-* prints any rules which cannot be parsed by adblock package.
+ abpcheck is a command line utility to verify AdBlockPlus rules.Running: 
+ $ abpcheck easylist.txt
+ prints any rules which cannot be parsed by adblock package.
 
 ## adblocak
  adblock Package implements a parser and a matcher for AdBlockPlus rules.
@@ -194,7 +194,7 @@ type RulePart struct {
  RulePart is the base component of rules. It represents a single matching element, like an exact match, a wildcard, a domain anchor...
 
 ## adstop
-* adstop is an ad-blocking transparent HTTP/HTTPS proxy.
+ adstop is an ad-blocking transparent HTTP/HTTPS proxy.
  It was designed to run on low power, low memory ARM devices and serve a couple of clients, mostly old smartphones which cannot run adblockers themselves.
 
 Before using it, you have to configure your devices and network to make it accessible as a transparent proxy. One way to achieve this is to install a VPN on the server side and redirect all HTTP/HTTPS traffic to the proxy with routing rules. Then make the client browse through the VPN.
