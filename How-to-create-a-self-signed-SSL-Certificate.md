@@ -92,3 +92,5 @@ Step 7: Restart Apache and Test
     /etc/init.d/httpd stop
 
     https://public.akadia.com
+
+ &http://www.akadia.com/services/ssh_test_certificate.html
