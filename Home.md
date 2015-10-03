@@ -1,13 +1,13 @@
 ## abpcheck 
-abpcheck is a command line utility to verify AdBlockPlus rules.Running: 
-$ abpcheck easylist.txt
+* abpcheck is a command line utility to verify AdBlockPlus rules.Running: 
+* $ abpcheck easylist.txt
 prints any rules which cannot be parsed by adblock package.
 
 ## adblocak
- adblock Package implements a parser and a matcher for AdBlockPlus rules.
-import "github.com/pmezard/adblock/adblock"
+* adblock Package implements a parser and a matcher for AdBlockPlus rules.
+* import "github.com/pmezard/adblock/adblock"
 
-Package implements a parser and a matcher for AdBlockPlus rules.
+* Package implements a parser and a matcher for AdBlockPlus rules.
 
 The syntax of AdBlockPlus rules is partially defined in https://adblockplus.org/en/filter-cheatsheet and https://adblockplus.org/en/filters.
 
