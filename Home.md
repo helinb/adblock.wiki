@@ -201,14 +201,14 @@ HTTPS filtering requires the proxy to intercept the device traffic and decrypt i
 
 You also need to generate a certificate
 
-$ adstop -http localhost:1080 \
-	-https localhost:1081     \
-	-cache .adstop			  \
-	-max-age 24h			  \
-	-ca-cert /path/to/ca.cert \
-	-ca-key /path/to/ca.key   \
-	https://easylist-downloads.adblockplus.org/easylist.txt \
-	some_local_list.txt
+*$ adstop -http localhost:1080 \
+*	-https localhost:1081 \
+*	-cache .adstop	\
+*	-max-age 24h \		  
+*	-ca-cert /path/to/ca.cert \
+*	-ca-key /path/to/ca.key   \
+*	https://easylist-downloads.adblockplus.org/easylist.txt \
+*	some_local_list.txt
 
 starts the proxy and makes it listen on HTTP on port 1080, HTTPS on port 1081, fetch and load rules from easylist and a local file, cache easylist in an .adstop/ directory and refresh it every 24 hours.
 
